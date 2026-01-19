@@ -1,0 +1,32 @@
+{
+  "total_images": 15515,
+  "train_size": 10860,
+  "val_size": 2327,
+  "test_size": 2328,
+  "label_counts": {
+    "Dry": 7999,
+    "Recyclable": 5586,
+    "Wet": 985,
+    "Hazardous": 945
+  },
+  "mapping": {
+    "paper": "Recyclable",
+    "cardboard": "Recyclable",
+    "plastic": "Recyclable",
+    "metal": "Recyclable",
+    "brown-glass": "Recyclable",
+    "green-glass": "Recyclable",
+    "white-glass": "Recyclable",
+    "biological": "Wet",
+    "battery": "Hazardous",
+    "trash": "Dry",
+    "clothes": "Dry",
+    "shoes": "Dry"
+  },
+  "final_classes": [
+    "Dry",
+    "Wet",
+    "Recyclable",
+    "Hazardous"
+  ]
+}

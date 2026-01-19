@@ -1,0 +1,6 @@
+{
+  "Dry": 0,
+  "Wet": 1,
+  "Recyclable": 2,
+  "Hazardous": 3
+}
